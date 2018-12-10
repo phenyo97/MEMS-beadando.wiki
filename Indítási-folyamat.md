@@ -33,5 +33,13 @@ Visszalépünk a pi-ba a `cd pi` -al.
 
 Itt a scripteket megynitjuk `cd scripts/`és innen hivatkozunk az előre megírt kódunkra `v1 valami.py`. 
 
+Megjelenik a kódunk, ahol mi importáltuk az **os**-t illetve a **time-ot**, engedélyezzük a szenzort, hivatkozunk a könyvtárra ahol a w1 fájljai vannak, beolvassuk a fájl sorait majd kiíratjuka  képernyőre a hőmérsékletet.
+
+Kilépünk ebből a kódból és csak szimplán futtatjuk a következő kommandunkat:
+
+`python valami.py`
+
+folyamatosan meg fog jelenni az éppen mért hőmérséklet a konzolban.
+
 
 
