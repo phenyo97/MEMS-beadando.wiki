@@ -1,1 +1,1 @@
-Fejlesztői dokumentáció
+[Fejlesztői dokumentáció](https://github.com/phenyo97/MEMS-beadando/wiki/Fejleszt%C5%91i-dokument%C3%A1ci%C3%B3) 
