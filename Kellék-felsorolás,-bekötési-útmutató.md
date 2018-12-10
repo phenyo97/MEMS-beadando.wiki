@@ -1,5 +1,5 @@
 _**Kellékek:**_
-- Raspberry Pi Model B
+- Raspberry Pi 3 Model B
 - DS18B20 1 vezetékes digitális hőmérő szenzor
 - próbapanel 
 - 1db 4,7k ellenállás
